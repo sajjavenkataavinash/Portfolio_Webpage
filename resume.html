@@ -8,10 +8,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
-    /* ── Reset ── */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-    /* ── Page setup ── */
     html, body {
       font-family: 'Inter', Arial, sans-serif;
       font-size: 9.5pt;
@@ -28,11 +26,7 @@
       background: #fff;
     }
 
-    /* ── Header ── */
-    .header {
-      text-align: center;
-      margin-bottom: 10px;
-    }
+    .header { text-align: center; margin-bottom: 10px; }
 
     .header h1 {
       font-size: 20pt;
@@ -52,19 +46,10 @@
       flex-wrap: wrap;
     }
 
-    .contact-line a {
-      color: #1a6ea8;
-      text-decoration: none;
-    }
+    .contact-line a { color: #1a6ea8; text-decoration: none; }
+    .contact-line .sep { color: #aaa; }
 
-    .contact-line .sep {
-      color: #aaa;
-    }
-
-    /* ── Section ── */
-    .section {
-      margin-bottom: 10px;
-    }
+    .section { margin-bottom: 10px; }
 
     .section-title {
       font-size: 9.5pt;
@@ -77,36 +62,14 @@
       margin-bottom: 7px;
     }
 
-    /* ── Summary ── */
-    .summary-text {
-      color: #222;
-      margin-bottom: 7px;
-    }
+    .summary-text { color: #222; margin-bottom: 7px; }
+    .summary-text strong { color: #111; }
 
-    .summary-text strong {
-      color: #111;
-    }
+    .highlights-label { font-weight: 700; margin-bottom: 4px; color: #111; }
+    .highlights ul { padding-left: 14px; }
+    .highlights ul li { margin-bottom: 3px; color: #222; list-style-type: disc; }
 
-    .highlights-label {
-      font-weight: 700;
-      margin-bottom: 4px;
-      color: #111;
-    }
-
-    .highlights ul {
-      padding-left: 14px;
-    }
-
-    .highlights ul li {
-      margin-bottom: 3px;
-      color: #222;
-      list-style-type: disc;
-    }
-
-    /* ── Experience ── */
-    .job {
-      margin-bottom: 8px;
-    }
+    .job { margin-bottom: 8px; }
 
     .job-header {
       display: flex;
@@ -115,30 +78,10 @@
       margin-bottom: 1px;
     }
 
-    .job-company {
-      font-weight: 700;
-      font-size: 10pt;
-      color: #1a6ea8;
-    }
-
-    .job-dates {
-      font-size: 9pt;
-      color: #444;
-      white-space: nowrap;
-    }
-
-    .job-title {
-      font-weight: 700;
-      font-size: 9.5pt;
-      color: #111;
-      margin-bottom: 2px;
-    }
-
-    .job-meta {
-      font-size: 9pt;
-      color: #555;
-      margin-bottom: 5px;
-    }
+    .job-company { font-weight: 700; font-size: 10pt; color: #1a6ea8; }
+    .job-dates { font-size: 9pt; color: #444; white-space: nowrap; }
+    .job-title { font-weight: 700; font-size: 9.5pt; color: #111; margin-bottom: 2px; }
+    .job-meta { font-size: 9pt; color: #555; margin-bottom: 5px; }
 
     .job-desc {
       font-style: italic;
@@ -155,69 +98,36 @@
       font-size: 9pt;
     }
 
-    .bullet-group ul {
-      padding-left: 14px;
-    }
+    .bullet-group ul { padding-left: 14px; }
+    .bullet-group ul li { list-style-type: disc; margin-bottom: 2.5px; color: #222; }
 
-    .bullet-group ul li {
-      list-style-type: disc;
-      margin-bottom: 2.5px;
-      color: #222;
-    }
+    .project-row { margin-bottom: 5px; color: #222; }
+    .project-name { font-weight: 700; color: #111; }
+    .project-link { font-size: 8.5pt; color: #1a6ea8; text-decoration: none; margin-left: 6px; }
 
-    /* ── Education ── */
-    .edu-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-    }
+    .edu-row { display: flex; justify-content: space-between; align-items: baseline; }
+    .edu-school { font-weight: 700; color: #1a6ea8; }
+    .edu-degree { font-weight: 600; color: #111; }
 
-    .edu-school {
-      font-weight: 700;
-      color: #1a6ea8;
-    }
+    .skill-row { margin-bottom: 3px; color: #222; }
+    .skill-row strong { color: #111; }
 
-    .edu-degree {
-      font-weight: 600;
-      color: #111;
-    }
-
-    /* ── Skills ── */
-    .skill-row {
-      margin-bottom: 3px;
-      color: #222;
-    }
-
-    .skill-row strong {
-      color: #111;
-    }
-
-    /* ── Print ── */
     @media print {
       html, body { background: #fff; }
-      .page {
-        width: 100%;
-        margin: 0;
-        padding: 0.25in 0.4in 0.2in 0.45in;
-        box-shadow: none;
-      }
+      .page { width: 100%; margin: 0; padding: 0.25in 0.4in 0.2in 0.45in; box-shadow: none; }
       a { color: #1a6ea8 !important; text-decoration: none; }
     }
 
-    /* Screen preview shadow */
     @media screen {
       body { background: #f0f0f0; padding: 32px 0; }
-      .page {
-        box-shadow: 0 4px 32px rgba(0,0,0,0.12);
-        border-radius: 2px;
-      }
+      .page { box-shadow: 0 4px 32px rgba(0,0,0,0.12); border-radius: 2px; }
     }
   </style>
 </head>
 <body>
 <div class="page">
 
-  <!-- ══ HEADER ══ -->
+  <!-- HEADER -->
   <div class="header">
     <h1>Venkata Avinash Sajja</h1>
     <div class="contact-line">
@@ -226,53 +136,99 @@
       <span>(571) 233-2498</span>
       <span class="sep">·</span>
       <a href="https://linkedin.com/in/venkataavinash-sajja">linkedin.com/in/venkataavinash-sajja</a>
-      <span class="sep">·</span>
-      <span>Atlanta Metropolitan Area · Open to Remote</span>
     </div>
   </div>
 
-  <!-- ══ SUMMARY ══ -->
+  <!-- SUMMARY -->
   <div class="section">
     <div class="section-title">Summary</div>
     <p class="summary-text">
-      <strong>Technical Product Manager</strong> with 5+ years owning cloud infrastructure,
-      internal developer platform, and enterprise data products at global scale. Proven track
-      record of driving measurable outcomes across both <strong>internal engineering platforms</strong>
-      and <strong>external B2B customer-facing products</strong>, translating complex infrastructure
-      constraints into scalable platform capabilities that protect revenue, accelerate delivery,
-      and improve developer experience.
+      <strong>Senior Product Manager</strong> with 6+ years owning AI-powered developer platforms,
+      enterprise data infrastructure, and cloud-native reliability systems at global scale.
+      Currently at Datadog leading AI SDLC product strategy for 3,000+ engineers. Brings
+      <strong>deep technical fluency and architectural credibility to every platform decision</strong>,
+      combining infrastructure expertise across distributed systems, cloud platforms, and AI
+      automation with end-to-end PM ownership. Proven track record of measurable outcomes across both
+      internal engineering platforms and external B2B customer-facing products: revenue protected,
+      latency cut, and developer teams unblocked at scale.
     </p>
     <div class="highlights">
       <p class="highlights-label">Highlights include:</p>
       <ul>
-        <li>Redesigned <strong>Bigtable architecture</strong> to resolve a critical credit data API
-        performance crisis, reducing latency 91% (5s → 450ms), protecting $100M+ in SLA exposure,
-        and generating $5M in annual revenue across enterprise B2B customers.</li>
-        <li>Conceived and shipped <strong>Admin Portal</strong>, a 0→1 self-service cloud infrastructure provisioning
-        platform serving both internal engineering teams and external B2B enterprise customers globally, eliminating
-        95% of ServiceNow tickets and cutting customer onboarding time by 60% across 15+ teams.</li>
-        <li>Led <strong>platform reliability strategy</strong> across 100+ internal teams, reducing
-        MTTR 45% and increasing release velocity 80% via <strong>AI-automation</strong> without incident growth.</li>
+        <li>Shipped <strong>AI code validation framework</strong> reducing false positive deployment
+        rates from 3.4% to under 2% across 300+ engineering teams, enabling trusted AI throughput
+        at enterprise scale.</li>
+        <li>Redesigned <strong>Bigtable cluster architecture</strong> to resolve a critical credit
+        data API performance crisis, reducing latency 91% (5s to 450ms), protecting $100M+ in
+        SLA exposure, and generating $5M in annual revenue across enterprise B2B customers.</li>
+        <li>Conceived and shipped <strong>Admin Portal</strong>, a 0→1 self-service cloud
+        infrastructure platform eliminating 95% of ServiceNow tickets and cutting customer
+        onboarding time 60% across 15+ global teams.</li>
       </ul>
     </div>
   </div>
 
-  <!-- ══ EXPERIENCE ══ -->
+  <!-- EXPERIENCE -->
   <div class="section">
     <div class="section-title">Experience</div>
+
+    <!-- DATADOG -->
+    <div class="job">
+      <div class="job-header">
+        <span class="job-company">Datadog</span>
+        <span class="job-dates">Sept 2026 – Present</span>
+      </div>
+      <div class="job-title">Senior Product Manager, AI SDLC</div>
+      <div class="job-meta">New York, NY</div>
+      <p class="job-desc">
+        Owns product strategy for Datadog's AI SDLC Trusted Throughput platform serving 3,000+
+        engineers across 300+ teams. Responsible for AI code validation tooling, shadow testing
+        infrastructure, and DORA metrics accuracy to drive trusted, measurable adoption of
+        AI-assisted development at enterprise scale.
+      </p>
+
+      <div class="bullet-group">
+        <p class="bullet-group-title">AI Code Validation &amp; Shadow Testing</p>
+        <ul>
+          <li>Defined and shipped <strong>shadow testing framework</strong> for AI-generated PRs,
+          reducing false positive deployment rates from 3.4% to under 2% across 300+ engineering
+          teams, enabling faster AI code throughput with quantifiable safety guarantees.</li>
+          <li>Shipped <strong>3-checkpoint AI governance model</strong> (risk scoring, blast radius
+          classification, automated rollback gate), reducing manual PR validation toil 35% while
+          maintaining deployment safety standards across 3,000+ engineers.</li>
+          <li>Drove 30% improvement in <strong>DORA metrics accuracy</strong> by implementing
+          service-level scoping, non-production environment filtering, and business domain rollup,
+          establishing reliable measurement of AI adoption ROI across 300+ engineering teams.</li>
+        </ul>
+      </div>
+
+      <div class="bullet-group">
+        <p class="bullet-group-title">Platform Adoption &amp; AI SDLC Growth</p>
+        <ul>
+          <li>Increased <strong>AI SDLC tooling adoption</strong> from 41% to 67% across 300+
+          engineering teams by reducing validation friction and building trust through quantifiable
+          safety metrics and graduated rollout controls.</li>
+          <li>Partnered with engineering leads to define <strong>inverted pyramid platform
+          architecture</strong>, capturing 80% of engineer workflows with a common platform
+          while supporting customization at the entry layer for specialized teams.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- EQUIFAX -->
     <div class="job">
       <div class="job-header">
         <span class="job-company">Equifax</span>
         <span class="job-dates">Feb 2020 – Nov 2025</span>
       </div>
-      <div class="job-title">Technical Product Manager, Cloud Platform &amp; Data Infrastructure</div>
-      <div class="job-meta">Atlanta Metropolitan Area &nbsp;·&nbsp; Contractor (Feb 2020 – Jan 2022) → Full-time (Feb 2022 – Nov 2025)</div>
+      <div class="job-title">Technical Product Manager, Cloud Infrastructure &amp; Data Platform (SRE)</div>
+      <div class="job-meta">Atlanta Metropolitan Area</div>
       <p class="job-desc">
-        Owned product strategy and roadmap for the Equifax Data Fabric, a cloud-native enterprise
-        data platform consolidating 250B+ records from 100+ previously siloed sources and serving
-        800M+ consumers across 24 global markets and 7 GCP regions. Delivered end-to-end product
-        lifecycle across high-throughput data query APIs, self-service infrastructure tooling, and
-        developer platforms for both internal engineering teams and external B2B enterprise customers.
+        Drove product strategy for the Equifax Data Fabric: a cloud-native enterprise data platform
+        consolidating 250B+ records from 100+ previously siloed sources, serving 800M+ consumers
+        across 24 global markets and 7 GCP regions. Combined SRE execution with full TPM ownership
+        across high-throughput data query APIs, self-service developer tooling, and cloud-native
+        infrastructure for both internal engineering teams and external B2B enterprise customers.
       </p>
 
       <div class="bullet-group">
@@ -280,39 +236,59 @@
         <ul>
           <li>Eliminated a critical performance bottleneck in Equifax's highest-revenue credit data
           query API by redesigning <strong>Bigtable cluster architecture</strong>, reducing latency
-          91% from 5s to 450ms for millions of daily B2B enterprise queries.</li>
+          91% (5s to 450ms) for millions of daily B2B enterprise queries.</li>
           <li>Protected $100M+ in <strong>SLA exposure</strong> by stabilizing API performance during
           a high-growth enterprise demand surge across financial institutions and lenders.</li>
           <li>Generated $5M in annual revenue by defining <strong>monetization strategy</strong> across
           upgraded enterprise Bigtable infrastructure tiers.</li>
           <li>Improved enterprise customer retention 40% by restoring <strong>SLA compliance</strong>
-          and sustained 99.9% service availability on Google Cloud.</li>
+          and sustaining 99.9% service availability on Google Cloud.</li>
         </ul>
       </div>
 
       <div class="bullet-group">
-        <p class="bullet-group-title">Self-Service Platform &amp; Developer Productivity</p>
+        <p class="bullet-group-title">Developer Platform &amp; Reliability</p>
         <ul>
-          <li>Reduced infrastructure provisioning time 60% by owning 0→1 launch of self-service Admin Portal.</li>
-          <li>Eliminated 95% of <strong>ServiceNow ticket volume</strong> and cut customer onboarding
-          time by 60% by replacing manual provisioning workflows with a <strong>secure UI-based
-          self-service platform</strong>.</li>
-          <li>Improved delivery velocity 40% across 15+ engineering teams by defining reusable
+          <li>Conceived and shipped Admin Portal: a 0→1 <strong>self-service infrastructure
+          platform</strong> eliminating 95% of ServiceNow ticket volume and cutting customer
+          onboarding time 60% across 15+ engineering teams globally.</li>
+          <li>Improved delivery velocity 40% across 15+ teams by defining reusable
           <strong>Kubernetes deployment standards</strong> and self-service infrastructure workflows.</li>
-          <li>Reduced MTTR 45% by standardizing <strong>monitoring and on-call frameworks</strong>
-          across 100+ engineering teams.</li>
-          <li>Increased release velocity 80% without incident growth by leading
-          <strong>cross-functional reliability readiness tradeoffs</strong> and introducing
-          AI-assisted incident automation.</li>
-          <li>Managed <strong>cloud infrastructure lifecycle</strong> across global platforms using
-          <strong>Terraform (IaC)</strong>, enabling consistent, auditable provisioning across
-          GCP and AWS at scale.</li>
+          <li>Reduced MTTR 45% and increased release velocity 80% without incident growth by
+          introducing <strong>AI-assisted incident automation</strong> and standardized on-call
+          frameworks across 100+ engineering teams.</li>
+          <li>Managed <strong>cloud infrastructure lifecycle</strong> across GCP and AWS using
+          <strong>Terraform (IaC)</strong>, enabling consistent, auditable provisioning at global scale.</li>
         </ul>
       </div>
     </div>
   </div>
 
-  <!-- ══ EDUCATION ══ -->
+  <!-- PROJECTS -->
+  <div class="section">
+    <div class="section-title">Personal Projects</div>
+
+    <div class="project-row">
+      <span class="project-name">K8s Remediation Analyzer</span>
+      <a class="project-link" href="https://k8s-remediation-analyzer.vercel.app">k8s-remediation-analyzer.vercel.app</a>
+      <span> · </span>
+      <a class="project-link" href="https://github.com/sajjavenkataavinash/K8s_remediation_analyzer">github</a><br/>
+      AI agent built with React 18 + Claude API that autonomously diagnoses and remediates
+      Kubernetes incidents via multi-step tool-calling chains. Demonstrates end-to-end ownership
+      of a GenAI-native product: spec, build, ship, iterate.
+    </div>
+
+    <div class="project-row">
+      <span class="project-name">Job Search Tracker</span>
+      <a class="project-link" href="https://sajjavenkataavinash.github.io/Job_search_tool">sajjavenkataavinash.github.io/Job_search_tool</a>
+      <span> · </span>
+      <a class="project-link" href="https://github.com/sajjavenkataavinash/Job_search_tool">github</a><br/>
+      Automated pipeline: daily job fetch via JSearch API, AI-powered resume tailoring with
+      Claude Haiku, GitHub Actions orchestration, Datadog RUM monitoring.
+    </div>
+  </div>
+
+  <!-- EDUCATION -->
   <div class="section">
     <div class="section-title">Education</div>
     <div class="edu-row">
@@ -324,24 +300,26 @@
     </div>
   </div>
 
-  <!-- ══ SKILLS ══ -->
+  <!-- SKILLS -->
   <div class="section">
     <div class="section-title">Skills</div>
     <div class="skill-row">
       <strong>Product &amp; Strategy:</strong>
-      Platform &amp; Infrastructure Products, 0→1 Product Builds, Roadmapping, OKRs &amp; KPI Design,
-      Go-to-Market Strategy, SLA Governance, Developer Experience (DX), B2B SaaS, Monetization Strategy
+      Developer Platform Strategy, 0→1 Product Builds, GenAI Product Development,
+      AI SDLC Tooling, Roadmapping, OKRs &amp; KPI Design, Go-to-Market Strategy,
+      SLA Governance, Developer Experience (DX), B2B SaaS, Monetization Strategy
     </div>
     <div class="skill-row">
-      <strong>Cloud &amp; Infrastructure:</strong>
-      Google Cloud Platform (GCP), AWS, Kubernetes, Bigtable, BigQuery, API Design &amp; Strategy,
-      Observability &amp; Monitoring, SLOs/SLIs, Infrastructure as Code (Terraform),
+      <strong>AI &amp; Cloud:</strong>
+      Claude API (Anthropic), Shadow Testing, DORA Metrics, LLM Tool Calling,
+      AI-Ops Automation, Google Cloud Platform (GCP), AWS, Kubernetes, Bigtable, BigQuery,
+      API Design &amp; Strategy, Observability &amp; Monitoring, Terraform (IaC),
       Distributed Systems, Incident Management
     </div>
     <div class="skill-row">
       <strong>Leadership &amp; Execution:</strong>
       Cross-Functional Leadership, Stakeholder Alignment, Executive Communication,
-      Release Planning, Tradeoff Management, Agile / Scrum
+      React 18, GitHub Actions, Datadog RUM, Release Planning, Tradeoff Management, Agile / Scrum
     </div>
   </div>
 
